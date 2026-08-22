@@ -292,11 +292,7 @@ As requested by the Hackathon Track rules:
 
 # 👥 Contributors
 
-| Reg No | ID | Name |
-|------|------|------|
-| 22BIT0151 | HCLTFP1791789 | Vineeth Kumar Kondur |
-| 22BCE2504 | HCLTFP1784827 | Yashasvi Verma |
-| 22BIT0198 | HCLTFP1782131 | Prassan Agarwal |
-| 22BIT0333 | HCLTFP1789766 | Rounit Kumar |
+Yashasvi Verma
+
 
 ---
